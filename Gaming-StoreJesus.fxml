@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Abre este archivo desde Scene Builder. Coloca los JPG/PNG en images/. -->
+
+<BorderPane prefHeight="720.0" prefWidth="1100.0" stylesheets="@../gaming-dashboard.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <left>
+      <VBox prefWidth="170.0" styleClass="sidebar">
+         <children>
+            <Label styleClass="brand" text="Game Store" />
+            <Button mnemonicParsing="false" styleClass="nav-active" text="◉   Browse" />
+            <Button mnemonicParsing="false" styleClass="nav" text="▣   News" />
+            <Button mnemonicParsing="false" styleClass="nav" text="🛒   Store" />
+            <Button mnemonicParsing="false" styleClass="nav" text="⚙   Settings" />
+            <Button mnemonicParsing="false" styleClass="nav" text="?   Help" />
+            <Region VBox.vgrow="ALWAYS" />
+            <Button mnemonicParsing="false" styleClass="nav" text="⇥   Logout" />
+         </children>
+         <padding><Insets bottom="22.0" top="28.0" /></padding>
+      </VBox>
+   </left>
+   <center>
+      <VBox spacing="18.0" styleClass="page">
+         <children>
+            <HBox alignment="CENTER_LEFT" spacing="15.0">
+               <children>
+                  <Label styleClass="back" text="‹    ›" />
+                  <TextField prefHeight="30.0" prefWidth="205.0" promptText="🔍  Search" />
+                  <Region HBox.hgrow="ALWAYS" />
+                  <ImageView fitHeight="38.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../Downloads/descarga%20(25).jpg" />
+                     </image>
+                  </ImageView>
+                  <Label styleClass="username" text="M.Olise" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="140.0" style="-fx-background-color: #6666;" styleClass="welcome-card">
+               <children>
+                  <VBox alignment="CENTER" prefWidth="370.0">
+                     <children>
+                        <Label styleClass="welcome-title" text="Welcome&#10;Jesús Sánchez" textAlignment="CENTER" />
+                        <Label styleClass="welcome-subtitle" text="We are happy to see you here" />
+                     </children>
+                  </VBox>
+                  <ImageView fitHeight="118.0" fitWidth="162.0" preserveRatio="true">
+                     <image><Image url="@../../Downloads/descarga%20(21).jpg" /></image>
+                  </ImageView>
+               </children>
+            </HBox>
+            <Label styleClass="section-title" text="Popular games" />
+            <HBox spacing="12.0">
+               <children>
+                  <VBox style="-fx-background-color: #2222;" styleClass="game-card"><children><ImageView fitHeight="96.0" fitWidth="174.0" preserveRatio="false"><image><Image url="@../../Downloads/among%20us%20speciel.jpg" /></image></ImageView><Label styleClass="game-name" text="Among us" /><Label styleClass="stars" text="★★★★★" /></children></VBox>
+                  <VBox style="-fx-background-color: #2222;" styleClass="game-card"><children><ImageView fitHeight="96.0" fitWidth="174.0" preserveRatio="false"><image><Image url="@../../Downloads/EE%20Games.jpg" /></image></ImageView><Label styleClass="game-name" text="Minecraft" /><Label styleClass="stars" text="★★★★★" /></children></VBox>
+                  <VBox style="-fx-background-color: #2222;" styleClass="game-card"><children><ImageView fitHeight="96.0" fitWidth="174.0" preserveRatio="false"><image><Image url="@../../Downloads/7%20tips%20for%20surviving%20Elden%20Ring’s%20ruthless___.jpg" /></image></ImageView><Label styleClass="game-name" text="Sims 4" /><Label styleClass="stars" text="★★★★★" /></children></VBox>
+                  <VBox style="-fx-background-color: #2222;" styleClass="game-card"><children><ImageView fitHeight="96.0" fitWidth="174.0" preserveRatio="false"><image><Image url="@../../Downloads/Grand%20Theft%20Auto%20V.jpg" /></image></ImageView><Label styleClass="game-name" text="GTA 5" /><Label styleClass="stars" text="★★★★★" /></children></VBox>
+               </children>
+            </HBox>
+            <Label styleClass="section-title" text="Best shooting games" />
+            <HBox spacing="12.0">
+               <children>
+                  <VBox style="-fx-background-color: #2222;" styleClass="game-card"><children><ImageView fitHeight="96.0" fitWidth="174.0" preserveRatio="false"><image><Image url="@../../Downloads/descarga%20(22).jpg" /></image></ImageView><Label styleClass="game-name" text="PUBG" /><Label styleClass="stars" text="★★★★★" /></children></VBox>
+                  <VBox style="-fx-background-color: #2222;" styleClass="game-card"><children><ImageView fitHeight="96.0" fitWidth="174.0" preserveRatio="false" style="visibility: #2222;"><image><Image url="@../../Downloads/descarga%20(23).jpg" /></image></ImageView><Label styleClass="game-name" text="Fortnite" /><Label styleClass="stars" text="★★★★★" /></children></VBox>
+                  <VBox style="-fx-background-color: #2222;" styleClass="game-card"><children><ImageView fitHeight="96.0" fitWidth="174.0" preserveRatio="false"><image><Image url="@../../Downloads/descarga%20(24).jpg" /></image></ImageView><Label styleClass="game-name" text="Battlefield 1" /><Label styleClass="stars" text="★★★★★" /></children></VBox>
+                  <VBox style="-fx-background-color: #2222;" styleClass="game-card"><children><ImageView fitHeight="96.0" fitWidth="174.0" preserveRatio="false"><image><Image url="@../../Downloads/call%20of%20duty.jpg" /></image></ImageView><Label styleClass="game-name" text="Call of Duty Warzone" /><Label styleClass="stars" text="★★★★★" /></children></VBox>
+               </children>
+            </HBox>
+         </children>
+         <padding><Insets bottom="35.0" left="35.0" right="35.0" top="28.0" /></padding>
+      </VBox>
+   </center>
+</BorderPane>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<!-- Abre en Scene Builder. Añade los escudos/fotos dentro de images/. -->
+<BorderPane prefHeight="720.0" prefWidth="1300.0" stylesheets="@football-match.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <left>
+      <VBox prefWidth="460.0" styleClass="match-panel">
+         <children>
+            <HBox alignment="CENTER_LEFT" styleClass="league"><children><Label styleClass="back" text="←" /><Label styleClass="league-name" text="UEFA Champions League" /><Label styleClass="live" text="●  Live" /></children></HBox>
+            <HBox alignment="CENTER" styleClass="score-box"><children>
+               <VBox alignment="CENTER" prefWidth="145.0"><children><ImageView fitHeight="75.0" fitWidth="75.0" preserveRatio="true"><image><Image url="@images/barcelona.png" /></image></ImageView><Label styleClass="team" text="FC Barcelona" /></children></VBox>
+               <VBox alignment="CENTER" prefWidth="130.0"><children><Label styleClass="score" text="3 - 0" /><Label styleClass="minute" text="85'" /></children></VBox>
+               <VBox alignment="CENTER" prefWidth="145.0"><children><ImageView fitHeight="75.0" fitWidth="75.0" preserveRatio="true"><image><Image url="@images/getafe.png" /></image></ImageView><Label styleClass="team" text="Getafe" /></children></VBox>
+            </children></HBox>
+            <VBox alignment="CENTER" spacing="16.0" styleClass="details"><children>
+               <Label styleClass="details-title" text="Match Details" />
+               <GridPane hgap="70.0" vgap="16.0"><children>
+                  <Label styleClass="stat-num" text="12" GridPane.columnIndex="0" GridPane.rowIndex="0" /><Label styleClass="stat-name" text="Shooting" GridPane.columnIndex="1" GridPane.rowIndex="0" /><Label styleClass="stat-num" text="8" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+                  <Label styleClass="stat-num" text="29" GridPane.columnIndex="0" GridPane.rowIndex="1" /><Label styleClass="stat-name" text="Attacks" GridPane.columnIndex="1" GridPane.rowIndex="1" /><Label styleClass="stat-num" text="20" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+                  <Label styleClass="stat-num" text="60" GridPane.columnIndex="0" GridPane.rowIndex="2" /><Label styleClass="stat-name" text="Possession" GridPane.columnIndex="1" GridPane.rowIndex="2" /><Label styleClass="stat-num" text="40" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+                  <Label styleClass="stat-num" text="3" GridPane.columnIndex="0" GridPane.rowIndex="3" /><Label styleClass="stat-name" text="Yellow Cards" GridPane.columnIndex="1" GridPane.rowIndex="3" /><Label styleClass="stat-num" text="1" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+                  <Label styleClass="stat-num" text="8" GridPane.columnIndex="0" GridPane.rowIndex="4" /><Label styleClass="stat-name" text="Corners" GridPane.columnIndex="1" GridPane.rowIndex="4" /><Label styleClass="stat-num" text="3" GridPane.columnIndex="2" GridPane.rowIndex="4" />
+               </children></GridPane>
+            </children></VBox>
+            <VBox alignment="CENTER" styleClass="head"><children><Label styleClass="head-title" text="Head To Head" /><HBox alignment="CENTER" spacing="32.0"><children><ImageView fitHeight="45.0" fitWidth="45.0" preserveRatio="true"><image><Image url="@images/barcelona.png" /></image></ImageView><Label styleClass="head-text" text="Win     Draw     Loss" /><ImageView fitHeight="45.0" fitWidth="45.0" preserveRatio="true"><image><Image url="@images/getafe.png" /></image></ImageView></children></HBox></children></VBox>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <VBox styleClass="right-panel"><children>
+         <HBox alignment="CENTER" styleClass="tabs"><children><Label styleClass="tab-selected" text="LINEUP" /><Label styleClass="tab" text="STATS" /><Label styleClass="tab" text="MATCH FACT" /><Label styleClass="tab" text="TABLE" /><Label styleClass="tab" text="NEWS" /></children></HBox>
+         <StackPane styleClass="pitch-wrap" VBox.vgrow="ALWAYS"><children>
+            <ImageView fitHeight="545.0" fitWidth="610.0" preserveRatio="false"><image><Image url="@images/pitch.png" /></image></ImageView>
+            <VBox alignment="TOP_CENTER" maxWidth="610.0"><children><HBox alignment="CENTER" styleClass="coach"><children><ImageView fitHeight="58.0" fitWidth="65.0" preserveRatio="true"><image><Image url="@images/coach.png" /></image></ImageView><VBox><children><Label styleClass="coach-name" text="Ronald Koeman" /><Label styleClass="coach-role" text="Coach" /></children></VBox></children></HBox></children></VBox>
+            <Pane prefHeight="520.0" prefWidth="590.0"><children>
+               <VBox alignment="CENTER" layoutX="250.0" layoutY="90.0" styleClass="player"><children><ImageView fitHeight="38.0" fitWidth="38.0"><image><Image url="@images/player1.png" /></image></ImageView><Label text="7 Antoine Griezmann" /><Label styleClass="rating" text="7.5" /></children></VBox>
+               <VBox alignment="CENTER" layoutX="78.0" layoutY="205.0" styleClass="player"><children><ImageView fitHeight="38.0" fitWidth="38.0"><image><Image url="@images/player2.png" /></image></ImageView><Label text="16 Pedri" /><Label styleClass="rating" text="7.4" /></children></VBox>
+               <VBox alignment="CENTER" layoutX="260.0" layoutY="205.0" styleClass="player"><children><ImageView fitHeight="38.0" fitWidth="38.0"><image><Image url="@images/player3.png" /></image></ImageView><Label text="10 Lionel Messi" /><Label styleClass="rating blue" text="8.0 ★" /></children></VBox>
+               <VBox alignment="CENTER" layoutX="445.0" layoutY="205.0" styleClass="player"><children><ImageView fitHeight="38.0" fitWidth="38.0"><image><Image url="@images/player4.png" /></image></ImageView><Label text="11 Ousmane Dembélé" /><Label styleClass="rating" text="7.7" /></children></VBox>
+               <VBox alignment="CENTER" layoutX="160.0" layoutY="330.0" styleClass="player"><children><ImageView fitHeight="38.0" fitWidth="38.0"><image><Image url="@images/player5.png" /></image></ImageView><Label text="21 Frenkie de Jong" /><Label styleClass="rating" text="7.4" /></children></VBox>
+               <VBox alignment="CENTER" layoutX="390.0" layoutY="330.0" styleClass="player"><children><ImageView fitHeight="38.0" fitWidth="38.0"><image><Image url="@images/player6.png" /></image></ImageView><Label text="8 Miralem Pjanic" /><Label styleClass="rating" text="7.6" /></children></VBox>
+               <VBox alignment="CENTER" layoutX="260.0" layoutY="455.0" styleClass="player"><children><ImageView fitHeight="38.0" fitWidth="38.0"><image><Image url="@images/player7.png" /></image></ImageView><Label text="13 Neto" /><Label styleClass="rating orange" text="6.7" /></children></VBox>
+            </children></Pane>
+         </children></StackPane>
+      </children></VBox>
+   </center>
+</BorderPane>

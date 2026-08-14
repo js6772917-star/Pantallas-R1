@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+
+<BorderPane prefHeight="700" prefWidth="1300" stylesheets="@../../Downloads/contacts_app/src/main/resources/styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sample.MainController">
+
+    <!-- ========================= LEFT PROFILE PANEL ========================= -->
+    <left>
+        <VBox prefWidth="430" spacing="0">
+
+            <!-- Yellow header with avatar + name -->
+            <StackPane prefHeight="260" styleClass="profile-header">
+                <VBox alignment="CENTER" spacing="14">
+                    <StackPane maxHeight="140" maxWidth="140">
+                        <Circle fill="TRANSPARENT" radius="70" styleClass="profile-avatar" />
+                        <ImageView fx:id="profileImage" fitHeight="132" fitWidth="132" preserveRatio="true">
+                            <clip>
+                                <Circle centerX="66" centerY="66" radius="66" />
+                            </clip>
+                     <image>
+                        <Image url="@../../Downloads/descarga%20(20).jpg" />
+                     </image>
+                        </ImageView>
+                    </StackPane>
+                    <Label fx:id="profileName" styleClass="profile-name" text="José de Jesús Sánchez" />
+                </VBox>
+            </StackPane>
+
+            <!-- Contact detail fields -->
+            <VBox prefHeight="1000" spacing="22">
+                <padding><Insets bottom="30" left="40" right="40" top="30" /></padding>
+
+                <VBox spacing="4">
+                    <Label styleClass="field-label" text="Tlefono Celular" />
+                    <Label fx:id="mobilePhoneValue" styleClass="field-value" text="+418  xx-xxx-xxx" />
+                </VBox>
+
+                <VBox spacing="4">
+                    <Label styleClass="field-label" text="Trabajo" />
+                    <Label fx:id="workPhoneValue" styleClass="field-value" text="+469 xx-xxx-xxx" />
+                </VBox>
+
+                <VBox spacing="4">
+                    <Label styleClass="field-label" text="Email" />
+                    <Label fx:id="emailValue" styleClass="field-value" text="sanchezzzjesus111@gmail.com" />
+                </VBox>
+
+                <Region VBox.vgrow="ALWAYS" />
+
+                <Button fx:id="editButton" onAction="#onEdit" styleClass="edit-button" text="Editar" />
+            </VBox>
+        </VBox>
+    </left>
+
+    <!-- ========================= RIGHT CONTENT AREA ========================= -->
+    <center>
+        <VBox spacing="20">
+            <padding><Insets bottom="20" left="30" right="40" top="30" /></padding>
+
+            <!-- Top bar: title + create + search + menu -->
+            <HBox alignment="CENTER_LEFT" spacing="14">
+                <Label styleClass="section-title" text="Los Mas llamados" />
+                <Region HBox.hgrow="ALWAYS" />
+                <Button fx:id="createContactButton" onAction="#onCreateContact" styleClass="create-contact-button" text="Crear contacto" />
+            <ImageView fitHeight="34.0" fitWidth="34.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Pictures/Screenshots/Captura%20de%20pantalla%202026-08-14%20083008.png" />
+               </image>
+            </ImageView>
+                <Button fx:id="searchButton" onAction="#onSearch" styleClass="icon-button" />
+            <ImageView fitHeight="29.0" fitWidth="34.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Downloads/Download%20Vector%20magnifying%20glass%20icon%20with%20reflection%20Isolated%20on%20white%20background_%20for%20free.jpg" />
+               </image>
+            </ImageView>
+                <Button fx:id="menuButton" onAction="#onMenu" styleClass="icon-button" />
+            </HBox>
+
+            <!-- Most Contacted chips (populated dynamically via contact_item.fxml in the controller) -->
+            <HBox fx:id="mostContactedBox" alignment="CENTER_LEFT" spacing="16" />
+
+            <Label styleClass="section-title" text="Contactos" />
+
+            <!-- Search field (optional, shown/hidden via searchButton) -->
+            <TextField fx:id="searchField" managed="false" promptText="Search contacts..." styleClass="search-field" visible="false" />
+
+            <!-- Contacts table -->
+            <HBox spacing="4" VBox.vgrow="ALWAYS">
+                <TableView fx:id="contactsTable" styleClass="contacts-table" HBox.hgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colAvatar" prefWidth="50" sortable="false" text="" />
+                        <TableColumn fx:id="colName" prefWidth="220" text="Nombre del Contacto" />
+                        <TableColumn fx:id="colPhone" prefWidth="180" text="Telefono Celular" />
+                        <TableColumn fx:id="colEmail" prefWidth="260" text="Email" />
+                        <TableColumn fx:id="colActions" prefWidth="140" sortable="false" text="Actions" />
+                    </columns>
+                </TableView>
+
+                <!-- A-Z quick index -->
+                <VBox fx:id="azIndexBox" alignment="CENTER" prefWidth="24" spacing="6">
+                    <padding><Insets top="10" /></padding>
+                    <!-- Populate A..Z labels in the controller, e.g.:
+                         for (char c = 'A'; c <= 'Z'; c++) {
+                             Label l = new Label(String.valueOf(c));
+                             l.getStyleClass().add("az-index");
+                             azIndexBox.getChildren().add(l);
+                         }
+                    -->
+                </VBox>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

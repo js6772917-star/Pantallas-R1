@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<!-- Abre este archivo con Scene Builder. Las fotos deben estar en images/. -->
+
+<BorderPane prefHeight="720.0" prefWidth="1100.0" stylesheets="@../instagram-feed.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <left>
+      <VBox prefWidth="195.0" styleClass="sidebar">
+         <children>
+            <Label styleClass="logo" text="◎ Instagram" />
+            <ImageView fitHeight="92.0" fitWidth="92.0" preserveRatio="true" styleClass="profile-photo"><image><Image url="@../../Downloads/𝑴𝒊𝒌𝒖%20𝒊𝒄𝒐𝒏𝒔.jpg" /></image></ImageView>
+            <Label prefHeight="18.0" prefWidth="126.0" styleClass="profile-name" text="Jesus Sanchez">
+               <font>
+                  <Font name="Bookman Old Style Bold" size="16.0" />
+               </font></Label>
+            <Label styleClass="handle" text="\@Thejxnz" />
+            <Separator styleClass="divider" />
+            <Button styleClass="menu-active" text="⌂   Feed" />
+            <Button styleClass="menu" text="◷   Stories" />
+            <Button styleClass="menu" text="⌕   Explore" />
+            <Button styleClass="menu" text="♧   Notifications" />
+            <Button styleClass="menu" text="➤   Direct" />
+            <Button styleClass="menu" text="▣   IG TV" />
+            <Button styleClass="menu" text="⚙   Settings" />
+            <Button styleClass="menu" text="♙   Profile" />
+         </children>
+         <padding><Insets bottom="25.0" top="28.0" /></padding>
+      </VBox>
+   </left>
+   <center>
+      <VBox spacing="15.0" styleClass="content">
+         <children>
+            <HBox alignment="CENTER_LEFT">
+               <children>
+                  <Button styleClass="add-post" text="+ Add Post" />
+                  <Region HBox.hgrow="ALWAYS" />
+                  <TextField prefHeight="34.0" prefWidth="235.0" promptText="                                    ⌕" />
+               </children>
+            </HBox>
+            <Label styleClass="feed-title" text="Feed" />
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="feed-scroll" VBox.vgrow="ALWAYS">
+               <content>
+                  <TilePane hgap="13.0" prefColumns="3" prefTileHeight="305.0" prefTileWidth="251.0" vgap="13.0">
+                     <children>
+                        <VBox styleClass="post-card"><children><ImageView fitHeight="249.0" fitWidth="251.0" preserveRatio="false"><image><Image url="@../../Downloads/descarga%20(28).jpg" /></image></ImageView><HBox alignment="CENTER_LEFT" spacing="7.0" styleClass="post-info"><children><ImageView fitHeight="29.0" fitWidth="29.0" preserveRatio="true"><image><Image url="@../../Downloads/descarga%20(29).jpg" /></image></ImageView><VBox HBox.hgrow="ALWAYS"><children><Label styleClass="post-user" text="Denalis_MTY" /><Label styleClass="post-time" text="4 DAYS AGO" /></children></VBox><Label styleClass="actions" text="♡ 12K   ◯ 2K" /></children></HBox></children></VBox>
+                        <VBox styleClass="post-card"><children><ImageView fitHeight="249.0" fitWidth="251.0" preserveRatio="false"><image><Image url="@../../Downloads/descarga%20(30).jpg" /></image></ImageView><HBox alignment="CENTER_LEFT" spacing="7.0" styleClass="post-info"><children><ImageView fitHeight="29.0" fitWidth="29.0" preserveRatio="true"><image><Image url="@../../Downloads/🔥🔥🔥.jpg" /></image></ImageView><VBox HBox.hgrow="ALWAYS"><children><Label styleClass="post-user" text="Alexis Sanchez" /><Label styleClass="post-time" text="1 HOUR AGO" /></children></VBox><Label styleClass="actions" text="♡ 10   ◯ 2" /></children></HBox></children></VBox>
+                        <VBox styleClass="post-card"><children><ImageView fitHeight="249.0" fitWidth="251.0" preserveRatio="false"><image><Image url="@../../Downloads/Ryan%20gosling%20and%20rei%20ayanami.jpg" /></image></ImageView><HBox alignment="CENTER_LEFT" spacing="7.0" styleClass="post-info"><children><ImageView fitHeight="29.0" fitWidth="29.0" preserveRatio="true"><image><Image url="@../../Downloads/icon%20Shinji%20IKari%20Mandrake.jpg" /></image></ImageView><VBox HBox.hgrow="ALWAYS"><children><Label styleClass="post-user" text="Amo a Rei" /><Label styleClass="post-time" text="1 MIN AGO" /></children></VBox><Label styleClass="actions" text="♡ 2   ◯ 1" /></children></HBox></children></VBox>
+                        <VBox styleClass="post-card"><children><ImageView fitHeight="249.0" fitWidth="251.0" preserveRatio="false"><image><Image url="@../../Downloads/descarga%20(39).jpg" /></image></ImageView><HBox styleClass="post-info"><children>
+                                    <ImageView fitHeight="29.0" fitWidth="29.0" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../Pictures/Screenshots/Captura%20de%20pantalla%202026-08-14%20105440.png" />
+                                       </image>
+                                    </ImageView><Label styleClass="post-user" text="Motosashi Okano" /></children></HBox></children></VBox>
+                        <VBox styleClass="post-card"><children><ImageView fitHeight="249.0" fitWidth="251.0" preserveRatio="false"><image><Image url="@../../Pictures/Screenshots/Captura%20de%20pantalla%202026-08-14%20105404.png" /></image></ImageView><HBox styleClass="post-info"><children>
+                                    <ImageView fitHeight="29.0" fitWidth="29.0" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../Pictures/Screenshots/Captura%20de%20pantalla%202026-08-14%20105649.png" />
+                                       </image>
+                                    </ImageView><Label styleClass="post-user" text="El Dibu Mar" /></children></HBox></children></VBox>
+                        <VBox styleClass="post-card"><children><ImageView fitHeight="249.0" fitWidth="251.0" preserveRatio="false"><image><Image url="@../../Pictures/Screenshots/Captura%20de%20pantalla%202026-08-14%20105547.png" /></image></ImageView><HBox styleClass="post-info"><children>
+                                    <ImageView fitHeight="29.0" fitWidth="29.0" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../Pictures/Screenshots/Captura%20de%20pantalla%202026-08-14%20105632.png" />
+                                       </image>
+                                    </ImageView><Label styleClass="post-user" text="EL rubius omg" /></children></HBox></children></VBox>
+                     </children>
+                  </TilePane>
+               </content>
+            </ScrollPane>
+         </children>
+         <padding><Insets bottom="25.0" left="18.0" right="22.0" top="20.0" /></padding>
+      </VBox>
+   </center>
+</BorderPane>
